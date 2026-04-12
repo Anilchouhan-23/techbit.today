@@ -1,3 +1,8 @@
+export const metadata = {
+  title: 'Terms and Conditions - TechBit',
+  description: 'TechBit Terms and Conditions. Read the terms governing your use of our software review and comparison website.',
+};
+
 export default function TermsConditions() {
   return (
     <div className="max-w-4xl mx-auto px-4 py-16 sm:px-6 lg:px-8">

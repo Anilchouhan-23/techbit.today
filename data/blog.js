@@ -37,6 +37,7 @@ Most CRM vendors offer free trials. Take advantage of these to test the software
     readTime: '8 min read',
     category: 'Guides',
     image: '/blog/crm-guide.jpg',
+    thumbnail: 'https://images.unsplash.com/photo-1552664730-d307ca884978?w=800&h=400&fit=crop&auto=format',
   },
   {
     id: 2,
@@ -74,6 +75,7 @@ When evaluating AI features in PM software, focus on practical value over market
     readTime: '6 min read',
     category: 'Trends',
     image: '/blog/ai-pm.jpg',
+    thumbnail: 'https://images.unsplash.com/photo-1485827404703-89b55fcc595e?w=800&h=400&fit=crop&auto=format',
   },
   {
     id: 3,
@@ -111,6 +113,7 @@ Consider your regulatory requirements, data sensitivity, IT capabilities, budget
     readTime: '7 min read',
     category: 'Analysis',
     image: '/blog/cloud-onprem.jpg',
+    thumbnail: 'https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=800&h=400&fit=crop&auto=format',
   },
   {
     id: 4,
@@ -164,6 +167,7 @@ An open API allows you to build custom integrations and automate workflows speci
     readTime: '9 min read',
     category: 'Guides',
     image: '/blog/accounting-features.jpg',
+    thumbnail: 'https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=800&h=400&fit=crop&auto=format',
   },
   {
     id: 5,
@@ -201,6 +205,7 @@ Document your evaluation process and rationale. This creates accountability and 
     readTime: '5 min read',
     category: 'Best Practices',
     image: '/blog/comparison-process.jpg',
+    thumbnail: 'https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800&h=400&fit=crop&auto=format',
   },
 ];
 

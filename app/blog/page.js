@@ -34,11 +34,14 @@ export default function BlogPage() {
             key={post.id}
             className="bg-white dark:bg-gray-800 rounded-xl shadow-sm border border-gray-200 dark:border-gray-700 overflow-hidden hover:shadow-lg hover:scale-[1.02] transition-all duration-300 flex flex-col"
           >
-            {/* Gradient Top */}
-            <div className={`h-40 bg-gradient-to-br ${gradients[index % gradients.length]} flex items-center justify-center`}>
-              <span className="text-white/90 text-5xl font-bold">
-                {post.title.charAt(0)}
-              </span>
+            {/* Thumbnail Image */}
+            <div className={`h-48 bg-gradient-to-br ${gradients[index % gradients.length]} relative overflow-hidden`}>
+              <img
+                src={post.thumbnail}
+                alt={post.title}
+                loading="lazy"
+                className="w-full h-full object-cover"
+              />
             </div>
 
             {/* Content */}

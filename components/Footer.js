@@ -13,11 +13,21 @@ const resources = [
   { href: '/contact', label: 'Contact' },
 ];
 
+const legalLinks = [
+  { href: '/privacy-policy', label: 'Privacy Policy' },
+  { href: '/terms-conditions', label: 'Terms of Service' },
+  { href: '/affiliate-disclaimer', label: 'Affiliate Disclaimer' },
+  { href: '/cookie-policy', label: 'Cookie Policy' },
+  { href: '/security-policy', label: 'Security Policy' },
+  { href: '/accessibility', label: 'Accessibility' },
+  { href: '/dmca', label: 'DMCA Policy' },
+];
+
 export default function Footer() {
   return (
     <footer className="bg-gray-50 dark:bg-gray-900 border-t border-gray-200 dark:border-gray-800">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-8">
           {/* Column 1: Brand */}
           <div>
             <Link
@@ -69,7 +79,26 @@ export default function Footer() {
             </ul>
           </div>
 
-          {/* Column 4: Newsletter */}
+          {/* Column 4: Legal */}
+          <div>
+            <h3 className="text-sm font-semibold text-gray-900 dark:text-white uppercase tracking-wider">
+              Legal
+            </h3>
+            <ul className="mt-4 space-y-2">
+              {legalLinks.map((link) => (
+                <li key={link.href}>
+                  <Link
+                    href={link.href}
+                    className="text-sm text-gray-600 hover:text-primary-600 dark:text-gray-400 dark:hover:text-primary-400 transition-colors"
+                  >
+                    {link.label}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </div>
+
+          {/* Column 5: Newsletter */}
           <div>
             <h3 className="text-sm font-semibold text-gray-900 dark:text-white uppercase tracking-wider">
               Newsletter
@@ -77,11 +106,11 @@ export default function Footer() {
             <p className="mt-4 text-sm text-gray-600 dark:text-gray-400">
               Stay updated with the latest software reviews and comparisons.
             </p>
-            <form className="mt-4 flex flex-col sm:flex-row gap-2" action="#">
+            <form className="mt-4 flex flex-col gap-2" action="#">
               <input
                 type="email"
                 placeholder="Enter your email"
-                className="flex-1 min-w-0 px-3 py-2 text-sm rounded-md border border-gray-300 dark:border-gray-700 bg-white dark:bg-gray-800 text-gray-900 dark:text-gray-100 placeholder-gray-400 dark:placeholder-gray-500 focus:outline-none focus:ring-2 focus:ring-primary-500 focus:border-primary-500"
+                className="min-w-0 px-3 py-2 text-sm rounded-md border border-gray-300 dark:border-gray-700 bg-white dark:bg-gray-800 text-gray-900 dark:text-gray-100 placeholder-gray-400 dark:placeholder-gray-500 focus:outline-none focus:ring-2 focus:ring-primary-500 focus:border-primary-500"
               />
               <button
                 type="submit"
@@ -105,7 +134,7 @@ export default function Footer() {
               Privacy Policy
             </Link>
             <Link href="/terms-conditions" className="text-sm text-gray-500 hover:text-primary-600 dark:text-gray-400 dark:hover:text-primary-400 transition-colors">
-              Terms & Conditions
+              Terms &amp; Conditions
             </Link>
           </div>
         </div>

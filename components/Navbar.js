@@ -6,6 +6,7 @@ import { usePathname } from 'next/navigation';
 import { useTheme } from './ThemeProvider';
 
 const navLinks = [
+  { href: '/', label: 'Home' },
   { href: '/software', label: 'Software' },
   { href: '/categories', label: 'Categories' },
   { href: '/compare', label: 'Compare' },

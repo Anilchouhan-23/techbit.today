@@ -95,6 +95,16 @@ export default async function BlogDetailPage({ params }) {
           </div>
         </header>
 
+        {/* Featured Image */}
+        <div className="relative h-64 sm:h-80 md:h-96 rounded-2xl overflow-hidden mb-10 bg-gradient-to-br from-primary-600 to-primary-800">
+          <img
+            src={post.thumbnail?.replace('w=800&h=400', 'w=1200&h=600') || `https://picsum.photos/seed/${post.slug}/1200/600`}
+            alt={post.title}
+            loading="lazy"
+            className="w-full h-full object-cover"
+          />
+        </div>
+
         {/* Content */}
         <div className="prose-custom">
           {renderContent(post.content)}
